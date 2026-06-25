@@ -1,12 +1,12 @@
 # First PR Demo
 
-This is a sampl project to practise making pull requets with GitHub.
+This is a sample project to practise making pull requests with GitHub.
 
 ## Features
 
 - Simple and clean
-- Easy to contibute to
-- Great for learing git workflows
+- Easy to contribute to
+- Great for learning git workflows
 
 ## Getting Started
 
